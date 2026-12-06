@@ -175,9 +175,19 @@
       "title": "Super Science",
       "slug": "super-science-",
       "first_seen_at": "2026-12-04 22:46:57 UTC"
+    },
+    "501": {
+      "title": "Barcelona vs ManCity",
+      "slug": "barcelona-vs-mancity",
+      "first_seen_at": "2026-12-06 18:51:11 UTC"
+    },
+    "502": {
+      "title": "Real Madrid Vs Arsenal",
+      "slug": "real-madrid-vs-arsenal-",
+      "first_seen_at": "2026-12-06 18:51:11 UTC"
     }
   },
   "branch_filters": {},
-  "last_check_at": "2026-12-06 10:33:59 UTC",
+  "last_check_at": "2026-12-06 18:51:11 UTC",
   "last_update_id": 26509664
 }
