@@ -225,9 +225,14 @@
       "title": "The Odyssey",
       "slug": "the-odyssey",
       "first_seen_at": "2026-12-10 08:02:31 UTC"
+    },
+    "505": {
+      "title": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "slug": "detective-conan:-the-counterfeit-case-of-ultra-30",
+      "first_seen_at": "2026-12-14 04:48:29 UTC"
     }
   },
   "branch_filters": {},
-  "last_check_at": "2026-12-13 13:51:20 UTC",
+  "last_check_at": "2026-12-14 04:48:29 UTC",
   "last_update_id": 26509664
 }
