@@ -230,9 +230,19 @@
       "title": "Detective Conan: The Counterfeit Case of Ultra 30",
       "slug": "detective-conan:-the-counterfeit-case-of-ultra-30",
       "first_seen_at": "2026-12-14 04:48:29 UTC"
+    },
+    "509": {
+      "title": "Home Alone",
+      "slug": "home-alone",
+      "first_seen_at": "2026-12-16 07:30:31 UTC"
+    },
+    "510": {
+      "title": "A Mouse Hunt for Christmas",
+      "slug": "a-mouse-hunt-for-christmas",
+      "first_seen_at": "2026-12-16 07:30:31 UTC"
     }
   },
   "branch_filters": {},
-  "last_check_at": "2026-12-15 15:47:06 UTC",
+  "last_check_at": "2026-12-16 07:30:31 UTC",
   "last_update_id": 26509664
 }
