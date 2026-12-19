@@ -240,9 +240,14 @@
       "title": "A Mouse Hunt for Christmas",
       "slug": "a-mouse-hunt-for-christmas",
       "first_seen_at": "2026-12-16 07:30:31 UTC"
+    },
+    "463": {
+      "title": "Jumanji: Open World",
+      "slug": "jumanji:-open-world",
+      "first_seen_at": "2026-12-19 17:26:49 UTC"
     }
   },
   "branch_filters": {},
-  "last_check_at": "2026-12-19 12:55:38 UTC",
-  "last_update_id": 26509664
+  "last_check_at": "2026-12-19 17:26:49 UTC",
+  "last_update_id": 26509665
 }
