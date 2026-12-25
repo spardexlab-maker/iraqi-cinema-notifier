@@ -265,9 +265,14 @@
       "title": "العيون الساهرة",
       "slug": "العيون-الساهرة",
       "first_seen_at": "2026-12-23 09:30:40 UTC"
+    },
+    "519": {
+      "title": "New Year’s Eve 2027",
+      "slug": "new-year’s-eve-2027",
+      "first_seen_at": "2026-12-25 20:36:18 UTC"
     }
   },
   "branch_filters": {},
-  "last_check_at": "2026-12-25 15:14:55 UTC",
+  "last_check_at": "2026-12-25 20:36:18 UTC",
   "last_update_id": 26509665
 }
